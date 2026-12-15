@@ -1,0 +1,12 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+*.scc
+*.dca
+*.oca
+*.obj
+vb*.tmp
+*.vbw
+**/_del/*
+*.exe
+*.log
+test/benchmark/speed.txt
+test/benchmark/test.txt
